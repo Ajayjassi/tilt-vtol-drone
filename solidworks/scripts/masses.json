@@ -1,0 +1,1866 @@
+{
+"aileron_servo_R": [
+23,
+"KM1203MD class"
+],
+"aileron_servo_L": [
+23,
+"KM1203MD class"
+],
+"aileron_servo_tray_R": [
+5.01,
+"PA12-CF"
+],
+"aileron_servo_tray_L": [
+5.01,
+"PA12-CF"
+],
+"aileron_tray_lip_R": [
+3.11,
+"Carbon fibre plate"
+],
+"aileron_tray_lip_L": [
+3.11,
+"Carbon fibre plate"
+],
+"aileron_servo_screw1_R": [
+0.175,
+"M1.6x8 A2-70 stainless / 12.9 steel"
+],
+"aileron_servo_screw1_L": [
+0.175,
+"M1.6x8 A2-70 stainless / 12.9 steel"
+],
+"aileron_servo_screw2_R": [
+0.175,
+"M1.6x8 A2-70 stainless / 12.9 steel"
+],
+"aileron_servo_screw2_L": [
+0.175,
+"M1.6x8 A2-70 stainless / 12.9 steel"
+],
+"aileron_tray_screw1_R": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"aileron_tray_screw1_L": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"aileron_tray_screw2_R": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"aileron_tray_screw2_L": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"aileron_tray_screw3_R": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"aileron_tray_screw3_L": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"aileron_tray_screw4_R": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"aileron_tray_screw4_L": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"aileron_hinge_rod_R": [
+1.26,
+"Pultruded carbon rod"
+],
+"aileron_hinge_rod_L": [
+1.26,
+"Pultruded carbon rod"
+],
+"aileron_hinge_web_R": [
+38.18,
+"PA12-CF"
+],
+"aileron_hinge_web_L": [
+38.18,
+"PA12-CF"
+],
+"wing_lock_block_R": [
+8.17,
+"PA12-CF"
+],
+"wing_lock_block_L": [
+8.17,
+"PA12-CF"
+],
+"wing_lock_plug_R": [
+6.3,
+"7075-T6 aluminium, hard anodised grey"
+],
+"wing_lock_plug_L": [
+6.3,
+"7075-T6 aluminium, hard anodised grey"
+],
+"wing_lock_screw_R": [
+1.275,
+"M3 button head A2-70 stainless / 12.9 steel"
+],
+"wing_lock_screw_L": [
+1.275,
+"M3 button head A2-70 stainless / 12.9 steel"
+],
+"wing_boom_insert0a_R": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_boom_insert0a_L": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_boom_insert0b_R": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_boom_insert0b_L": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_boom_block1_R": [
+18.87,
+"PA12-CF"
+],
+"wing_boom_block1_L": [
+18.87,
+"PA12-CF"
+],
+"wing_boom_insert1a_R": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_boom_insert1a_L": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_boom_insert1b_R": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_boom_insert1b_L": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_boom_block2_R": [
+21.37,
+"PA12-CF"
+],
+"wing_boom_block2_L": [
+21.37,
+"PA12-CF"
+],
+"wing_rib01_R": [
+10.41,
+"Carbon fibre plate"
+],
+"wing_rib01_L": [
+10.41,
+"Carbon fibre plate"
+],
+"wing_rib02_R": [
+3.51,
+"Aircraft birch/balsa ply"
+],
+"wing_rib02_L": [
+3.51,
+"Aircraft birch/balsa ply"
+],
+"wing_rib03_R": [
+3.43,
+"Aircraft birch/balsa ply"
+],
+"wing_rib03_L": [
+3.43,
+"Aircraft birch/balsa ply"
+],
+"wing_rib04_R": [
+3.26,
+"Aircraft birch/balsa ply"
+],
+"wing_rib04_L": [
+3.26,
+"Aircraft birch/balsa ply"
+],
+"wing_rib05_R": [
+3.11,
+"Aircraft birch/balsa ply"
+],
+"wing_rib05_L": [
+3.11,
+"Aircraft birch/balsa ply"
+],
+"wing_rib06_R": [
+2.99,
+"Aircraft birch/balsa ply"
+],
+"wing_rib06_L": [
+2.99,
+"Aircraft birch/balsa ply"
+],
+"wing_rib07_R": [
+2.3,
+"Aircraft birch/balsa ply"
+],
+"wing_rib07_L": [
+2.3,
+"Aircraft birch/balsa ply"
+],
+"wing_rib08_R": [
+2.41,
+"Aircraft birch/balsa ply"
+],
+"wing_rib08_L": [
+2.41,
+"Aircraft birch/balsa ply"
+],
+"wing_rib09_R": [
+2.31,
+"Aircraft birch/balsa ply"
+],
+"wing_rib09_L": [
+2.31,
+"Aircraft birch/balsa ply"
+],
+"wing_rib10_R": [
+2.71,
+"Aircraft birch/balsa ply"
+],
+"wing_rib10_L": [
+2.71,
+"Aircraft birch/balsa ply"
+],
+"wing_rib11_R": [
+2.62,
+"Aircraft birch/balsa ply"
+],
+"wing_rib11_L": [
+2.62,
+"Aircraft birch/balsa ply"
+],
+"wing_centre_rib1_R": [
+11.04,
+"Carbon fibre plate"
+],
+"wing_centre_rib1_L": [
+11.04,
+"Carbon fibre plate"
+],
+"wing_centre_rib2_R": [
+10.42,
+"Carbon fibre plate"
+],
+"wing_centre_rib2_L": [
+10.42,
+"Carbon fibre plate"
+],
+"wing_mount_block1": [
+5.9,
+"PA12-CF"
+],
+"wing_mount_sleeve1": [
+2.65,
+"7075-T6 aluminium, hard anodised grey"
+],
+"wing_mount_block2": [
+5.9,
+"PA12-CF"
+],
+"wing_mount_sleeve2": [
+2.65,
+"7075-T6 aluminium, hard anodised grey"
+],
+"wing_mount_block3": [
+3.06,
+"PA12-CF"
+],
+"wing_mount_sleeve3": [
+1.38,
+"7075-T6 aluminium, hard anodised grey"
+],
+"wing_mount_block4": [
+3.06,
+"PA12-CF"
+],
+"wing_mount_sleeve4": [
+1.38,
+"7075-T6 aluminium, hard anodised grey"
+],
+"wing_cap_block1": [
+5.33,
+"PA12-CF"
+],
+"wing_cap_insert1": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"wing_cap_block2": [
+5.33,
+"PA12-CF"
+],
+"wing_cap_insert2": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"wing_centre_skin": [
+101.42,
+"Carbon/foam sandwich, 1.5-1.8 mm"
+],
+"wing_joiner": [
+69.38,
+"Roll-wrapped carbon tube"
+],
+"wing_centre_spar": [
+24.8,
+"Roll-wrapped carbon tube"
+],
+"wing_centre_aux_spar": [
+7.93,
+"Roll-wrapped carbon tube"
+],
+"wing_spar_R": [
+52.87,
+"Roll-wrapped carbon tube"
+],
+"wing_spar_L": [
+52.87,
+"Roll-wrapped carbon tube"
+],
+"wing_aux_spar_R": [
+16.91,
+"Roll-wrapped carbon tube"
+],
+"wing_aux_spar_L": [
+16.91,
+"Roll-wrapped carbon tube"
+],
+"wing_aux_pin_R": [
+5.85,
+"Roll-wrapped carbon tube"
+],
+"wing_aux_pin_L": [
+5.85,
+"Roll-wrapped carbon tube"
+],
+"wing_skin_R": [
+174.67,
+"Carbon/foam sandwich, 1.5-1.8 mm"
+],
+"wing_skin_L": [
+174.67,
+"Carbon/foam sandwich, 1.5-1.8 mm"
+],
+"wing_tip_R": [
+8.1,
+"XPS/Rohacell core, 80 gsm carbon skin"
+],
+"wing_tip_L": [
+8.1,
+"XPS/Rohacell core, 80 gsm carbon skin"
+],
+"elevon_servo_R": [
+23,
+"KM1203MD class"
+],
+"elevon_servo_L": [
+23,
+"KM1203MD class"
+],
+"elevon_servo_tray_R": [
+4.57,
+"PA12-CF"
+],
+"elevon_servo_tray_L": [
+4.57,
+"PA12-CF"
+],
+"elevon_tray_lip_R": [
+3.06,
+"Carbon fibre plate"
+],
+"elevon_tray_lip_L": [
+3.06,
+"Carbon fibre plate"
+],
+"elevon_servo_screw1_R": [
+0.175,
+"M1.6x8 A2-70 stainless / 12.9 steel"
+],
+"elevon_servo_screw1_L": [
+0.175,
+"M1.6x8 A2-70 stainless / 12.9 steel"
+],
+"elevon_servo_screw2_R": [
+0.175,
+"M1.6x8 A2-70 stainless / 12.9 steel"
+],
+"elevon_servo_screw2_L": [
+0.175,
+"M1.6x8 A2-70 stainless / 12.9 steel"
+],
+"elevon_tray_screw1_R": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"elevon_tray_screw1_L": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"elevon_tray_screw2_R": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"elevon_tray_screw2_L": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"elevon_tray_screw3_R": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"elevon_tray_screw3_L": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"elevon_tray_screw4_R": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"elevon_tray_screw4_L": [
+0.15,
+"M2x4 A2-70 stainless / 12.9 steel"
+],
+"elevon_hinge_rod_R": [
+1.31,
+"Pultruded carbon rod"
+],
+"elevon_hinge_rod_L": [
+1.31,
+"Pultruded carbon rod"
+],
+"elevon_hinge_web_R": [
+28.6,
+"PA12-CF"
+],
+"elevon_hinge_web_L": [
+28.6,
+"PA12-CF"
+],
+"tail_lock_block_R": [
+4.82,
+"PA12-CF"
+],
+"tail_lock_block_L": [
+4.82,
+"PA12-CF"
+],
+"tail_lock_plug_R": [
+2.26,
+"7075-T6 aluminium, hard anodised grey"
+],
+"tail_lock_plug_L": [
+2.26,
+"7075-T6 aluminium, hard anodised grey"
+],
+"tail_lock_screw_R": [
+1.275,
+"M3 button head A2-70 stainless / 12.9 steel"
+],
+"tail_lock_screw_L": [
+1.275,
+"M3 button head A2-70 stainless / 12.9 steel"
+],
+"tail_boom_insert0a_R": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_boom_insert0a_L": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_boom_insert0b_R": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_boom_insert0b_L": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_boom_block1_R": [
+10.83,
+"PA12-CF"
+],
+"tail_boom_block1_L": [
+10.83,
+"PA12-CF"
+],
+"tail_boom_insert1a_R": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_boom_insert1a_L": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_boom_insert1b_R": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_boom_insert1b_L": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_boom_block2_R": [
+11.62,
+"PA12-CF"
+],
+"tail_boom_block2_L": [
+11.62,
+"PA12-CF"
+],
+"tail_rib01_R": [
+6.15,
+"Carbon fibre plate"
+],
+"tail_rib01_L": [
+6.15,
+"Carbon fibre plate"
+],
+"tail_rib02_R": [
+2.14,
+"Aircraft birch/balsa ply"
+],
+"tail_rib02_L": [
+2.14,
+"Aircraft birch/balsa ply"
+],
+"tail_rib03_R": [
+2.12,
+"Aircraft birch/balsa ply"
+],
+"tail_rib03_L": [
+2.12,
+"Aircraft birch/balsa ply"
+],
+"tail_rib04_R": [
+2.07,
+"Aircraft birch/balsa ply"
+],
+"tail_rib04_L": [
+2.07,
+"Aircraft birch/balsa ply"
+],
+"tail_rib05_R": [
+2.04,
+"Aircraft birch/balsa ply"
+],
+"tail_rib05_L": [
+2.04,
+"Aircraft birch/balsa ply"
+],
+"tail_rib06_R": [
+2,
+"Aircraft birch/balsa ply"
+],
+"tail_rib06_L": [
+2,
+"Aircraft birch/balsa ply"
+],
+"tail_rib07_R": [
+1.57,
+"Aircraft birch/balsa ply"
+],
+"tail_rib07_L": [
+1.57,
+"Aircraft birch/balsa ply"
+],
+"tail_rib08_R": [
+1.45,
+"Aircraft birch/balsa ply"
+],
+"tail_rib08_L": [
+1.45,
+"Aircraft birch/balsa ply"
+],
+"tail_rib09_R": [
+1.41,
+"Aircraft birch/balsa ply"
+],
+"tail_rib09_L": [
+1.41,
+"Aircraft birch/balsa ply"
+],
+"tail_rib10_R": [
+1.72,
+"Aircraft birch/balsa ply"
+],
+"tail_rib10_L": [
+1.72,
+"Aircraft birch/balsa ply"
+],
+"tail_rib11_R": [
+1.69,
+"Aircraft birch/balsa ply"
+],
+"tail_rib11_L": [
+1.69,
+"Aircraft birch/balsa ply"
+],
+"tail_centre_rib1_R": [
+6.34,
+"Carbon fibre plate"
+],
+"tail_centre_rib1_L": [
+6.34,
+"Carbon fibre plate"
+],
+"tail_centre_rib2_R": [
+6.15,
+"Carbon fibre plate"
+],
+"tail_centre_rib2_L": [
+6.15,
+"Carbon fibre plate"
+],
+"tail_mount_block1": [
+4.25,
+"PA12-CF"
+],
+"tail_mount_sleeve1": [
+1.92,
+"7075-T6 aluminium, hard anodised grey"
+],
+"tail_mount_block2": [
+3.89,
+"PA12-CF"
+],
+"tail_mount_sleeve2": [
+1.75,
+"7075-T6 aluminium, hard anodised grey"
+],
+"tail_cap_block1": [
+3.96,
+"PA12-CF"
+],
+"tail_cap_insert1": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"tail_centre_skin": [
+57.97,
+"Carbon/foam sandwich, 1.5-1.8 mm"
+],
+"tail_joiner": [
+32.23,
+"Roll-wrapped carbon tube"
+],
+"tail_centre_spar": [
+12.83,
+"Roll-wrapped carbon tube"
+],
+"tail_centre_aux_spar": [
+4.21,
+"Roll-wrapped carbon tube"
+],
+"tail_spar_R": [
+31.47,
+"Roll-wrapped carbon tube"
+],
+"tail_spar_L": [
+31.47,
+"Roll-wrapped carbon tube"
+],
+"tail_aux_spar_R": [
+10.33,
+"Roll-wrapped carbon tube"
+],
+"tail_aux_spar_L": [
+10.33,
+"Roll-wrapped carbon tube"
+],
+"tail_aux_pin_R": [
+2.06,
+"Roll-wrapped carbon tube"
+],
+"tail_aux_pin_L": [
+2.06,
+"Roll-wrapped carbon tube"
+],
+"tail_skin_R": [
+114.38,
+"Carbon/foam sandwich, 1.5-1.8 mm"
+],
+"tail_skin_L": [
+114.38,
+"Carbon/foam sandwich, 1.5-1.8 mm"
+],
+"tail_tip_R": [
+4.04,
+"XPS/Rohacell core, 80 gsm carbon skin"
+],
+"tail_tip_L": [
+4.04,
+"XPS/Rohacell core, 80 gsm carbon skin"
+],
+"front_arm_head_R": [
+36.64,
+"PA12-CF"
+],
+"front_arm_head_L": [
+36.64,
+"PA12-CF"
+],
+"front_tilt_servo_R": [
+23,
+"KM1203MD class, 9.5 kg.cm at 7.4 V"
+],
+"front_tilt_servo_L": [
+23,
+"KM1203MD class, 9.5 kg.cm at 7.4 V"
+],
+"front_tilt_servo_screw1_R": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"front_tilt_servo_screw1_L": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"front_tilt_servo_screw2_R": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"front_tilt_servo_screw2_L": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"front_tilt_servo_screw3_R": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"front_tilt_servo_screw3_L": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"front_tilt_servo_screw4_R": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"front_tilt_servo_screw4_L": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"front_pivot_insert_R": [
+0.575,
+"M4x5.7 Brass heat-set insert"
+],
+"front_pivot_insert_L": [
+0.575,
+"M4x5.7 Brass heat-set insert"
+],
+"front_boom_R": [
+33.37,
+"Roll-wrapped carbon tube"
+],
+"front_boom_L": [
+33.37,
+"Roll-wrapped carbon tube"
+],
+"front_esc_R": [
+9,
+"Holybro Tekko32 F4 45A"
+],
+"front_esc_L": [
+9,
+"Holybro Tekko32 F4 45A"
+],
+"front_esc_pad_R": [
+0.65,
+"TPU 95A"
+],
+"front_esc_pad_L": [
+0.65,
+"TPU 95A"
+],
+"front_boom_cap_R": [
+3.6,
+"PA12-CF"
+],
+"front_boom_cap_L": [
+3.6,
+"PA12-CF"
+],
+"front_boom_cross_screw_R": [
+1.875,
+"M3x25 A2-70 stainless / 12.9 steel"
+],
+"front_boom_cross_screw_L": [
+1.875,
+"M3x25 A2-70 stainless / 12.9 steel"
+],
+"front_boom_cross_nut_R": [
+0.375,
+"M3 thin nut A2-70 stainless / 12.9 steel"
+],
+"front_boom_cross_nut_L": [
+0.375,
+"M3 thin nut A2-70 stainless / 12.9 steel"
+],
+"front_saddle_screw1_R": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"front_saddle_screw1_L": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"front_saddle_screw2_R": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"front_saddle_screw2_L": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"front_saddle_screw3_R": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"front_saddle_screw3_L": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"front_saddle_screw4_R": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"front_saddle_screw4_L": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"front_saddle_R": [
+28.53,
+"PA12-CF"
+],
+"front_saddle_L": [
+28.53,
+"PA12-CF"
+],
+"rear_arm_head_R": [
+36.64,
+"PA12-CF"
+],
+"rear_arm_head_L": [
+36.64,
+"PA12-CF"
+],
+"rear_tilt_servo_R": [
+23,
+"KM1203MD class, 9.5 kg.cm at 7.4 V"
+],
+"rear_tilt_servo_L": [
+23,
+"KM1203MD class, 9.5 kg.cm at 7.4 V"
+],
+"rear_tilt_servo_screw1_R": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_tilt_servo_screw1_L": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_tilt_servo_screw2_R": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_tilt_servo_screw2_L": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_tilt_servo_screw3_R": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_tilt_servo_screw3_L": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_tilt_servo_screw4_R": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_tilt_servo_screw4_L": [
+0.1875,
+"M1.6x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_pivot_insert_R": [
+0.575,
+"M4x5.7 Brass heat-set insert"
+],
+"rear_pivot_insert_L": [
+0.575,
+"M4x5.7 Brass heat-set insert"
+],
+"rear_boom_R": [
+29.54,
+"Roll-wrapped carbon tube"
+],
+"rear_boom_L": [
+29.54,
+"Roll-wrapped carbon tube"
+],
+"rear_esc_R": [
+9,
+"Holybro Tekko32 F4 45A"
+],
+"rear_esc_L": [
+9,
+"Holybro Tekko32 F4 45A"
+],
+"rear_esc_pad_R": [
+0.65,
+"TPU 95A"
+],
+"rear_esc_pad_L": [
+0.65,
+"TPU 95A"
+],
+"rear_boom_cap_R": [
+3.6,
+"PA12-CF"
+],
+"rear_boom_cap_L": [
+3.6,
+"PA12-CF"
+],
+"rear_boom_cross_screw_R": [
+1.875,
+"M3x25 A2-70 stainless / 12.9 steel"
+],
+"rear_boom_cross_screw_L": [
+1.875,
+"M3x25 A2-70 stainless / 12.9 steel"
+],
+"rear_boom_cross_nut_R": [
+0.375,
+"M3 thin nut A2-70 stainless / 12.9 steel"
+],
+"rear_boom_cross_nut_L": [
+0.375,
+"M3 thin nut A2-70 stainless / 12.9 steel"
+],
+"rear_saddle_screw1_R": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"rear_saddle_screw1_L": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"rear_saddle_screw2_R": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"rear_saddle_screw2_L": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"rear_saddle_screw3_R": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"rear_saddle_screw3_L": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"rear_saddle_screw4_R": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"rear_saddle_screw4_L": [
+3.04375,
+"M4x20 A2-70 stainless / 12.9 steel"
+],
+"skid_insert1_R": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"skid_insert1_L": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"skid_screw1_R": [
+0.9875,
+"M3x9 A2-70 stainless / 12.9 steel"
+],
+"skid_screw1_L": [
+0.9875,
+"M3x9 A2-70 stainless / 12.9 steel"
+],
+"skid_insert2_R": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"skid_insert2_L": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"skid_screw2_R": [
+0.9875,
+"M3x9 A2-70 stainless / 12.9 steel"
+],
+"skid_screw2_L": [
+0.9875,
+"M3x9 A2-70 stainless / 12.9 steel"
+],
+"skid_insert3_R": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"skid_insert3_L": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"skid_screw3_R": [
+0.9875,
+"M3x9 A2-70 stainless / 12.9 steel"
+],
+"skid_screw3_L": [
+0.9875,
+"M3x9 A2-70 stainless / 12.9 steel"
+],
+"skid_insert4_R": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"skid_insert4_L": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"skid_screw4_R": [
+0.9875,
+"M3x9 A2-70 stainless / 12.9 steel"
+],
+"skid_screw4_L": [
+0.9875,
+"M3x9 A2-70 stainless / 12.9 steel"
+],
+"rear_saddle_R": [
+22.19,
+"PA12-CF"
+],
+"rear_saddle_L": [
+22.19,
+"PA12-CF"
+],
+"rear_skid_R": [
+34.39,
+"PA12-CF"
+],
+"rear_skid_L": [
+34.39,
+"PA12-CF"
+],
+"rear_skid_foot_R": [
+0.67,
+"TPU 95A"
+],
+"rear_skid_foot_L": [
+0.67,
+"TPU 95A"
+],
+"battery_hatch_screw_x140_R": [
+0.45,
+"M2.5x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"battery_hatch_screw_x140_L": [
+0.45,
+"M2.5x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"battery_hatch_screw_x255_R": [
+0.45,
+"M2.5x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"battery_hatch_screw_x255_L": [
+0.45,
+"M2.5x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"battery_hatch_lip_R": [
+16.23,
+"PA12-CF"
+],
+"battery_hatch_lip_L": [
+16.23,
+"PA12-CF"
+],
+"rear_deck_screw_x606_R": [
+0.45,
+"M2.5x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_deck_screw_x606_L": [
+0.45,
+"M2.5x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_deck_screw_x820_R": [
+0.45,
+"M2.5x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_deck_screw_x820_L": [
+0.45,
+"M2.5x8 thread-forming A2-70 stainless / 12.9 steel"
+],
+"rear_deck_lip_R": [
+9.58,
+"PA12-CF"
+],
+"rear_deck_lip_L": [
+9.58,
+"PA12-CF"
+],
+"nose_frame": [
+28.09,
+"Carbon fibre plate"
+],
+"front_wing_frame": [
+49.86,
+"Carbon fibre plate"
+],
+"rear_wing_frame": [
+40.79,
+"Carbon fibre plate"
+],
+"aft_frame": [
+18.39,
+"Carbon fibre plate"
+],
+"equipment_floor": [
+77.83,
+"Carbon fibre plate"
+],
+"wing_support1": [
+7.63,
+"PA12-CF"
+],
+"wing_support_insert1": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_bolt1": [
+4.55,
+"M4x35 A2-70 stainless / 12.9 steel"
+],
+"wing_support2": [
+7.63,
+"PA12-CF"
+],
+"wing_support_insert2": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_bolt2": [
+4.55,
+"M4x35 A2-70 stainless / 12.9 steel"
+],
+"wing_support3": [
+6.76,
+"PA12-CF"
+],
+"wing_support_insert3": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_bolt3": [
+3.3,
+"M4x23 A2-70 stainless / 12.9 steel"
+],
+"wing_support4": [
+6.76,
+"PA12-CF"
+],
+"wing_support_insert4": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"wing_bolt4": [
+3.3,
+"M4x23 A2-70 stainless / 12.9 steel"
+],
+"tail_insert1": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_bolt1": [
+3.8,
+"M4x28 A2-70 stainless / 12.9 steel"
+],
+"tail_insert2": [
+0.7000000000000001,
+"M4x7 Brass heat-set insert"
+],
+"tail_bolt2": [
+3.7,
+"M4x26 A2-70 stainless / 12.9 steel"
+],
+"tail_block": [
+40,
+"PA12-CF"
+],
+"wing_fairing_screw1": [
+1.4,
+"M3x17 A2-70 stainless / 12.9 steel"
+],
+"wing_fairing_screw2": [
+1.4,
+"M3x17 A2-70 stainless / 12.9 steel"
+],
+"tail_cap_screw1": [
+1.2,
+"M3x13 A2-70 stainless / 12.9 steel"
+],
+"gps_cover": [
+5.1,
+"Polycarbonate"
+],
+"gps_base": [
+1.94,
+"PA12-CF"
+],
+"gps_module": [
+18,
+"M10 GNSS with compass"
+],
+"gimbal_plate": [
+18.81,
+"Carbon fibre plate"
+],
+"gimbal_top_plate": [
+5.64,
+"Carbon fibre plate"
+],
+"gimbal_damper1": [
+0.56,
+"TPU 95A"
+],
+"gimbal_damper2": [
+0.56,
+"TPU 95A"
+],
+"gimbal_damper3": [
+0.56,
+"TPU 95A"
+],
+"gimbal_damper4": [
+0.56,
+"TPU 95A"
+],
+"gimbal_yaw_motor": [
+25,
+"Ball gimbal camera, up to 200 g"
+],
+"gimbal_arm": [
+15,
+"bought"
+],
+"gimbal_ball": [
+85,
+"bought"
+],
+"gimbal_lens": [
+8,
+"bought"
+],
+"gimbal_ir_lens": [
+2,
+"bought"
+],
+"front_skid_insert1": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"front_skid_screw1": [
+1.4,
+"M3x16 A2-70 stainless / 12.9 steel"
+],
+"front_skid_insert2": [
+0.4538461538461539,
+"M3x5.7 Brass heat-set insert"
+],
+"front_skid_screw2": [
+1.4,
+"M3x16 A2-70 stainless / 12.9 steel"
+],
+"front_skid": [
+26.88,
+"PA12-CF"
+],
+"front_skid_pad": [
+17.92,
+"PA12-CF"
+],
+"front_skid_foot": [
+0.67,
+"TPU 95A"
+],
+"pitot_tube": [
+6.3,
+"4 mm pitot-static A2-70 stainless / 12.9 steel"
+],
+"pitot_grommet": [
+0.15,
+"TPU 95A"
+],
+"battery_hatch": [
+21.94,
+"Glass/foam sandwich, 1.8 mm"
+],
+"wing_fairing": [
+34.9,
+"Glass/foam sandwich, 1.8 mm"
+],
+"rear_deck": [
+34.6,
+"Glass/foam sandwich, 1.8 mm"
+],
+"tail_cap": [
+10.2,
+"Glass/foam sandwich, 1.8 mm"
+],
+"lower_shell": [
+181.23,
+"Carbon/foam sandwich, 1.5-1.8 mm"
+],
+"battery_pack": [
+1400,
+"Molicel P50B 6S3P, 324 Wh"
+],
+"battery_mat": [
+8,
+"TPU 95A"
+],
+"battery_strap1": [
+6,
+"TPU 95A"
+],
+"battery_strap2": [
+6,
+"TPU 95A"
+],
+"fc_pad1": [
+0.5,
+"TPU 95A"
+],
+"fc_pad2": [
+0.5,
+"TPU 95A"
+],
+"fc_pad3": [
+0.5,
+"TPU 95A"
+],
+"fc_pad4": [
+0.5,
+"TPU 95A"
+],
+"flight_controller": [
+59,
+"Holybro Pixhawk 6C"
+],
+"nose_shelf": [
+7.83,
+"Carbon fibre plate"
+],
+"power_module": [
+42,
+"6S, 120 A continuous"
+],
+"servo_supply": [
+30,
+"7.4 V, 10 A continuous"
+],
+"receiver": [
+10,
+"ELRS/Crossfire receiver"
+],
+"telemetry_radio": [
+22,
+"SiK/ELRS telemetry"
+],
+"airspeed_sensor": [
+8,
+"MS4525 class"
+],
+"aileron_servo_arm_R": [
+1.59,
+"7075-T6 aluminium, anodised red"
+],
+"aileron_arm_screw_R": [
+0.25,
+"M2x6 A2-70 stainless / 12.9 steel"
+],
+"aileron_arm_ball_R": [
+0.3,
+"M1.6 ball stud A2-70 stainless / 12.9 steel"
+],
+"aileron_servo_arm_L": [
+1.59,
+"7075-T6 aluminium, anodised red"
+],
+"aileron_arm_screw_L": [
+0.25,
+"M2x6 A2-70 stainless / 12.9 steel"
+],
+"aileron_arm_ball_L": [
+0.3,
+"M1.6 ball stud A2-70 stainless / 12.9 steel"
+],
+"aileron_horn_R": [
+0.86,
+"Carbon fibre plate"
+],
+"aileron_horn_ball_R": [
+0.3,
+"M1.6 ball stud A2-70 stainless / 12.9 steel"
+],
+"aileron_R": [
+10.22,
+"XPS/Rohacell core, 80 gsm carbon skin"
+],
+"aileron_horn_L": [
+0.86,
+"Carbon fibre plate"
+],
+"aileron_horn_ball_L": [
+0.3,
+"M1.6 ball stud A2-70 stainless / 12.9 steel"
+],
+"aileron_L": [
+10.22,
+"XPS/Rohacell core, 80 gsm carbon skin"
+],
+"aileron_pushrod_R": [
+1.6,
+"M2 rod, 72 mm A2-70 stainless / 12.9 steel"
+],
+"aileron_link_a_R": [
+0.15,
+"PA12-CF"
+],
+"aileron_link_b_R": [
+0.15,
+"PA12-CF"
+],
+"aileron_pushrod_L": [
+1.6,
+"M2 rod, 72 mm A2-70 stainless / 12.9 steel"
+],
+"aileron_link_a_L": [
+0.15,
+"PA12-CF"
+],
+"aileron_link_b_L": [
+0.15,
+"PA12-CF"
+],
+"elevon_servo_arm_R": [
+1.4,
+"7075-T6 aluminium, anodised red"
+],
+"elevon_arm_screw_R": [
+0.25,
+"M2x6 A2-70 stainless / 12.9 steel"
+],
+"elevon_arm_ball_R": [
+0.3,
+"M1.6 ball stud A2-70 stainless / 12.9 steel"
+],
+"elevon_servo_arm_L": [
+1.4,
+"7075-T6 aluminium, anodised red"
+],
+"elevon_arm_screw_L": [
+0.25,
+"M2x6 A2-70 stainless / 12.9 steel"
+],
+"elevon_arm_ball_L": [
+0.3,
+"M1.6 ball stud A2-70 stainless / 12.9 steel"
+],
+"elevon_horn_R": [
+0.78,
+"Carbon fibre plate"
+],
+"elevon_horn_ball_R": [
+0.3,
+"M1.6 ball stud A2-70 stainless / 12.9 steel"
+],
+"elevon_R": [
+7.08,
+"XPS/Rohacell core, 80 gsm carbon skin"
+],
+"elevon_horn_L": [
+0.78,
+"Carbon fibre plate"
+],
+"elevon_horn_ball_L": [
+0.3,
+"M1.6 ball stud A2-70 stainless / 12.9 steel"
+],
+"elevon_L": [
+7.08,
+"XPS/Rohacell core, 80 gsm carbon skin"
+],
+"elevon_pushrod_R": [
+1.15,
+"M2 rod, 52 mm A2-70 stainless / 12.9 steel"
+],
+"elevon_link_a_R": [
+0.15,
+"PA12-CF"
+],
+"elevon_link_b_R": [
+0.15,
+"PA12-CF"
+],
+"elevon_pushrod_L": [
+1.15,
+"M2 rod, 52 mm A2-70 stainless / 12.9 steel"
+],
+"elevon_link_a_L": [
+0.15,
+"PA12-CF"
+],
+"elevon_link_b_L": [
+0.15,
+"PA12-CF"
+],
+"front_yoke_R": [
+49.44,
+"7075-T6 aluminium, hard anodised grey"
+],
+"front_tilt_horn_R": [
+3.56,
+"7075-T6 aluminium, anodised red"
+],
+"front_tilt_horn_screw_R": [
+1.1,
+"M3x11 A2-70 stainless / 12.9 steel"
+],
+"front_horn_yoke_screw1_R": [
+0.15,
+"M1.6x5 A2-70 stainless / 12.9 steel"
+],
+"front_horn_yoke_screw2_R": [
+0.15,
+"M1.6x5 A2-70 stainless / 12.9 steel"
+],
+"front_pivot_bearing_R": [
+1.6,
+"684ZZ 4x9x4 A2-70 stainless / 12.9 steel"
+],
+"front_pivot_shim_R": [
+0.3,
+"4 mm shim stack A2-70 stainless / 12.9 steel"
+],
+"front_pivot_screw_R": [
+2.25,
+"M4x12 shoulder A2-70 stainless / 12.9 steel"
+],
+"front_motor_mount_R": [
+6.38,
+"7075-T6 aluminium, anodised black"
+],
+"front_motor_base_R": [
+45,
+"Hobbywing XRotor 3115 900KV"
+],
+"front_motor_windings_R": [
+30,
+"bought"
+],
+"front_motor_screw1_R": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"front_motor_screw2_R": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"front_motor_screw3_R": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"front_motor_screw4_R": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"front_yoke_L": [
+49.44,
+"7075-T6 aluminium, hard anodised grey"
+],
+"front_tilt_horn_L": [
+3.56,
+"7075-T6 aluminium, anodised red"
+],
+"front_tilt_horn_screw_L": [
+1.1,
+"M3x11 A2-70 stainless / 12.9 steel"
+],
+"front_horn_yoke_screw1_L": [
+0.15,
+"M1.6x5 A2-70 stainless / 12.9 steel"
+],
+"front_horn_yoke_screw2_L": [
+0.15,
+"M1.6x5 A2-70 stainless / 12.9 steel"
+],
+"front_pivot_bearing_L": [
+1.6,
+"684ZZ 4x9x4 A2-70 stainless / 12.9 steel"
+],
+"front_pivot_shim_L": [
+0.3,
+"4 mm shim stack A2-70 stainless / 12.9 steel"
+],
+"front_pivot_screw_L": [
+2.25,
+"M4x12 shoulder A2-70 stainless / 12.9 steel"
+],
+"front_motor_mount_L": [
+6.38,
+"7075-T6 aluminium, anodised black"
+],
+"front_motor_base_L": [
+45,
+"Hobbywing XRotor 3115 900KV"
+],
+"front_motor_windings_L": [
+30,
+"bought"
+],
+"front_motor_screw1_L": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"front_motor_screw2_L": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"front_motor_screw3_L": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"front_motor_screw4_L": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"front_motor_bell_R": [
+32,
+"bought"
+],
+"front_motor_cap_R": [
+13,
+"bought"
+],
+"front_motor_shaft_R": [
+5,
+"bought"
+],
+"front_propeller_R": [
+16,
+"aero-naut CAMcarbon Light 10x7"
+],
+"front_prop_nut_R": [
+1.65,
+"M5 flange nyloc A2-70 stainless / 12.9 steel"
+],
+"front_motor_bell_L": [
+32,
+"bought"
+],
+"front_motor_cap_L": [
+13,
+"bought"
+],
+"front_motor_shaft_L": [
+5,
+"bought"
+],
+"front_propeller_L": [
+16,
+"aero-naut CAMcarbon Light 10x7"
+],
+"front_prop_nut_L": [
+1.65,
+"M5 flange nyloc A2-70 stainless / 12.9 steel"
+],
+"rear_yoke_R": [
+49.44,
+"7075-T6 aluminium, hard anodised grey"
+],
+"rear_tilt_horn_R": [
+3.56,
+"7075-T6 aluminium, anodised red"
+],
+"rear_tilt_horn_screw_R": [
+1.1,
+"M3x11 A2-70 stainless / 12.9 steel"
+],
+"rear_horn_yoke_screw1_R": [
+0.15,
+"M1.6x5 A2-70 stainless / 12.9 steel"
+],
+"rear_horn_yoke_screw2_R": [
+0.15,
+"M1.6x5 A2-70 stainless / 12.9 steel"
+],
+"rear_pivot_bearing_R": [
+1.6,
+"684ZZ 4x9x4 A2-70 stainless / 12.9 steel"
+],
+"rear_pivot_shim_R": [
+0.3,
+"4 mm shim stack A2-70 stainless / 12.9 steel"
+],
+"rear_pivot_screw_R": [
+2.25,
+"M4x12 shoulder A2-70 stainless / 12.9 steel"
+],
+"rear_motor_mount_R": [
+6.38,
+"7075-T6 aluminium, anodised black"
+],
+"rear_motor_base_R": [
+45,
+"Hobbywing XRotor 3115 900KV"
+],
+"rear_motor_windings_R": [
+30,
+"bought"
+],
+"rear_motor_screw1_R": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"rear_motor_screw2_R": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"rear_motor_screw3_R": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"rear_motor_screw4_R": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"rear_yoke_L": [
+49.44,
+"7075-T6 aluminium, hard anodised grey"
+],
+"rear_tilt_horn_L": [
+3.56,
+"7075-T6 aluminium, anodised red"
+],
+"rear_tilt_horn_screw_L": [
+1.1,
+"M3x11 A2-70 stainless / 12.9 steel"
+],
+"rear_horn_yoke_screw1_L": [
+0.15,
+"M1.6x5 A2-70 stainless / 12.9 steel"
+],
+"rear_horn_yoke_screw2_L": [
+0.15,
+"M1.6x5 A2-70 stainless / 12.9 steel"
+],
+"rear_pivot_bearing_L": [
+1.6,
+"684ZZ 4x9x4 A2-70 stainless / 12.9 steel"
+],
+"rear_pivot_shim_L": [
+0.3,
+"4 mm shim stack A2-70 stainless / 12.9 steel"
+],
+"rear_pivot_screw_L": [
+2.25,
+"M4x12 shoulder A2-70 stainless / 12.9 steel"
+],
+"rear_motor_mount_L": [
+6.38,
+"7075-T6 aluminium, anodised black"
+],
+"rear_motor_base_L": [
+45,
+"Hobbywing XRotor 3115 900KV"
+],
+"rear_motor_windings_L": [
+30,
+"bought"
+],
+"rear_motor_screw1_L": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"rear_motor_screw2_L": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"rear_motor_screw3_L": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"rear_motor_screw4_L": [
+1.15625,
+"M3x12 A2-70 stainless / 12.9 steel"
+],
+"rear_motor_bell_R": [
+32,
+"bought"
+],
+"rear_motor_cap_R": [
+13,
+"bought"
+],
+"rear_motor_shaft_R": [
+5,
+"bought"
+],
+"rear_propeller_R": [
+16,
+"aero-naut CAMcarbon Light 10x7"
+],
+"rear_prop_nut_R": [
+1.65,
+"M5 flange nyloc A2-70 stainless / 12.9 steel"
+],
+"rear_motor_bell_L": [
+32,
+"bought"
+],
+"rear_motor_cap_L": [
+13,
+"bought"
+],
+"rear_motor_shaft_L": [
+5,
+"bought"
+],
+"rear_propeller_L": [
+16,
+"aero-naut CAMcarbon Light 10x7"
+],
+"rear_prop_nut_L": [
+1.65,
+"M5 flange nyloc A2-70 stainless / 12.9 steel"
+]
+}

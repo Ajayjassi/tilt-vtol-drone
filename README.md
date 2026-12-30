@@ -1,6 +1,6 @@
 # Tilt VTOL Drone
 
-A tandem-wing drone that takes off vertically and flies on its wings. Four motors tilt between hover and forward flight, and two ailerons and two elevons steer it in cruise. This repository holds the complete design: the Blender model, CAD for every made part, print and cut files, drawings, the parts list, and the Python code that generates it all.
+A tandem-wing drone that takes off vertically and flies on its wings. Four motors tilt between hover and forward flight, and two ailerons and two elevons steer it in cruise. This repository holds the complete design: the Blender model, a SolidWorks assembly, CAD for every made part, print and cut files, drawings, the parts list, and the Python code that generates it all.
 
 ![The drone in hover](docs/images/drone_hover.png)
 
@@ -45,7 +45,8 @@ The structure is 7075-T6 aluminium, carbon tube and plate, and birch/balsa ply r
 | [`cad/parts/`](cad/parts) | 222 STEP files, one for each made part, sorted into `part`, `print`, `sheet` and `shell` |
 | [`manufacturing/print/`](manufacturing/print) | 83 STL files for 3D printing |
 | [`manufacturing/cut/`](manufacturing/cut) | 64 DXF files at 1:1 for cutting ribs, frames and plates |
-| [`docs/`](docs) | A3 drawings, parts list and pictures |
+| [`solidworks/`](solidworks) | SolidWorks assembly, all 466 parts, materials, exploded view drawing and the scripts that made them |
+| [`docs/`](docs) | A3 drawings, parts list, pictures and video |
 | [`source/`](source) | Python code that generates the design |
 | [`checks/`](checks) | Logs from the interference checks |
 
@@ -54,6 +55,19 @@ Names ending in `_L` and `_R` are the left and right parts. All dimensions are i
 ## Moving the Blender model
 
 Open `model/dolphin_vtol.blend`, select the object named `CONTROLS`, and change its custom properties. There is one tilt and one spin value for each motor, and one angle for each aileron and elevon.
+
+## SolidWorks assembly
+
+![The SolidWorks assembly in hover](docs/images/solidworks_hover.png)
+
+Open `solidworks/sw/Dolphin VTOL.SLDASM`. It was made in SolidWorks 2026, and older versions can't open it. Download the whole `solidworks/sw/` folder and keep its layout and file names, because the assemblies find their parts by them. Opening it on another computer has not been tested. If SolidWorks asks for a missing part, point it to `solidworks/sw/parts/`.
+
+- [Exploded views (PDF, 8 sheets)](solidworks/sw/drawing/Dolphin%20VTOL%20exploded%20views.pdf) show how the aircraft goes together. The SolidWorks drawing is in the same folder.
+- [Spin and tilt video](docs/video/solidworks_spin_and_tilt.mp4) shows the propellers and motor tilt moving, in 8 seconds.
+
+These files were made with an academic SolidWorks license, and the PDF is stamped "For Instructional Use Only".
+
+`solidworks/scripts/` holds the Python scripts that drove SolidWorks on Windows, kept for reference. They use the folder you run them from as their working folder, and some need files that are not included, such as a folder of STEP files for all 466 parts.
 
 ## Making the parts
 

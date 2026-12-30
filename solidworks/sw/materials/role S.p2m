@@ -1,0 +1,11 @@
+"blurryReflections" off
+"col1" 0.42 0.45 0.5
+"diffuse_factor" 1
+"num_cols" 1
+"reflectivity" 0
+"roughness" 0.6
+"specular_color" 1 1 1
+"specular_factor" 0.2
+"swP2M" on
+"sw_shader" defaultplastic
+"transparency" 0

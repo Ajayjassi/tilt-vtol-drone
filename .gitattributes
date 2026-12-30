@@ -7,3 +7,5 @@
 *.xlsx binary
 *.pdf binary
 *.png binary
+solidworks/sw/** -text -diff
+*.mp4 binary

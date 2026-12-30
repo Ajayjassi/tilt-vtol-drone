@@ -1,0 +1,22 @@
+"SurfaceFinishShaderType" 0
+"blurryReflections" on
+"bumpStrength" 0.001
+"bumpTexture" ""
+"col1" 1 1 1
+color texture "color_texname" "C:\Users\ajayj\tasks\dolphin-vtol-solidworks\sw\materials\prop_twill.png" 
+"diffuse_factor" 1
+"displacementDistance" 0.001
+"doubleSided" on
+"initTextureHeight" 0.016
+"initTextureWidth" 0.016
+"luminousIntensity" 0
+"mtl_ior" 1
+"num_cols" 0
+"reflectivity" 0.077
+"refractionRoughness" 0
+"roughness" 0.36
+"specular_color" 1 1 1
+"specular_factor" 0.47
+"swP2M" on
+"sw_shader" carbonfiberepoxy
+"transparency" 0

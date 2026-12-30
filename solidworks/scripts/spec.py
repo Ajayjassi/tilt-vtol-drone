@@ -1,0 +1,158 @@
+"""What each sheet shows. Row: (item name, role, what it does, [parts], offset in drone axes mm).
+Roles: F fixed, M moves, D drives, S fastener."""
+R=lambda *n:[f'{x}_R' for x in n]
+nr=lambda b,ks:[b.replace('#',str(k)) for k in ks]
+SHEETS=[
+dict(no=2,name='EX2 Motor tilt',title='MOTOR TILT UNIT',sub='Turns each motor from cruise to hover. Front right shown; four are fitted.',view=(-.62,.42,.72),
+ rows=[('Pivot screw','S','Axle on the outer end of the tilt axis',R('front_pivot_screw'),(0,-78,0)),
+  ('Ball bearing','M','Lets the yoke turn freely on the pivot screw',R('front_pivot_bearing'),(0,-54,0)),
+  ('Shim','M','Keeps the yoke clear of the arm head',R('front_pivot_shim'),(0,-36,0)),
+  ('Threaded insert','F','Holds the pivot screw in the arm head',R('front_pivot_insert'),(0,-20,0)),
+  ('Arm head','F','Fixed end of the arm; carries servo and pivot',R('front_arm_head'),(0,0,0)),
+  ('Tilt servo','D','Turns the tilt horn; sits inside the arm head',R('front_tilt_servo'),(0,48,0)),
+  ('Servo screw','S','Hold the servo in the arm head',R(*nr('front_tilt_servo_screw#',(1,2,3,4))),(0,72,0)),
+  ('Tilt horn','D','Carries servo torque into the yoke',R('front_tilt_horn'),(0,92,0)),
+  ('Horn centre screw','S','Holds the horn on the servo shaft',R('front_tilt_horn_screw'),(0,122,0)),
+  ('Yoke screw','S','Join horn and yoke so they turn as one',R('front_horn_yoke_screw1','front_horn_yoke_screw2'),(0,112,0)),
+  ('Yoke','M','U-frame that tilts and carries the motor',R('front_yoke'),(0,0,78)),
+  ('Motor mount','M','Plate between yoke and motor',R('front_motor_mount'),(0,0,104))],
+ chains=[('y',150,-21.1,['front_pivot_screw_R','front_pivot_bearing_R','front_pivot_shim_R','front_pivot_insert_R','front_arm_head_R','front_tilt_servo_R','front_tilt_horn_R','front_tilt_horn_screw_R']),('z',150,310,['front_arm_head_R','front_yoke_R','front_motor_mount_R'])],
+ arcs=[dict(axis='y',c=(150,425,80),r=40,a0=-95,a1=15,text='TILT -5\u00b0 TO 105\u00b0')],
+ how=['The servo (6) is held in the arm head (5), so only its shaft can turn.','The shaft turns the horn (8). Two screws (10) join the horn to the yoke (11).','On the other side the yoke runs on a ball bearing (2) around the pivot screw (1).','Servo shaft and pivot screw share one axis, so the motor tilts about a single line.','0\u00b0 is cruise, thrust forward. 90\u00b0 is hover, thrust up.']),
+dict(no=3,name='EX3 Motor and propeller',title='MOTOR AND PROPELLER DRIVE',sub='Direct drive with no gearbox. Front right shown; four are fitted.',view=(-.62,.34,.72),
+ rows=[('Propeller nut','S','Clamps the propeller on the shaft',R('front_prop_nut'),(0,0,205)),
+  ('Propeller','M','Makes the thrust; 254 mm (10 in) carbon',R('front_propeller'),(0,0,180)),
+  ('Motor cap','M','Joins the bell to the shaft',R('front_motor_cap'),(0,0,142)),
+  ('Motor bell','M','Outer rotor that spins around the windings',R('front_motor_bell'),(0,0,114)),
+  ('Shaft','M','Carries the spin up to the propeller',R('front_motor_shaft'),(0,0,75)),
+  ('Windings','D','Fixed coils that pull the bell round',R('front_motor_windings'),(0,0,48)),
+  ('Motor base','F','Holds the windings and the shaft bearings',R('front_motor_base'),(0,0,24)),
+  ('Motor mount','F','Plate between motor and yoke',R('front_motor_mount'),(0,0,0)),
+  ('Motor screw','S','Pass up through yoke and mount into the base',R(*nr('front_motor_screw#',(1,2,3,4))),(0,0,-62)),
+  ('Yoke','F','Tilts the whole motor (sheet 2)',R('front_yoke'),(0,0,-24))],
+ chains=[('z',150,310,['front_yoke_R','front_motor_mount_R','front_motor_base_R','front_motor_windings_R','front_motor_shaft_R','front_motor_bell_R','front_motor_cap_R','front_propeller_R','front_prop_nut_R'])],
+ arcs=[dict(axis='z',c=(150,310,300),r=38,a0=200,a1=520,text='RIGHT SIDE: COUNTER-CLOCKWISE')],
+ how=['The speed controller (sheet 4) feeds current to the windings (6), which stay still.','Their magnetic field pulls the bell (4) round.','The cap (3) joins bell and shaft (5), so they spin together.','The nut (1) clamps the propeller (2) to the shaft, so it turns at motor speed.','Right propellers turn counter-clockwise and left ones clockwise, seen from above in hover, so their torques cancel.']),
+dict(no=4,name='EX4 Motor arm',title='MOTOR ARM AND WING MOUNT',sub='Carries thrust into the wing and houses the speed controller. Front right shown.',view=(-.72,.42,.62),
+ rows=[('Arm head','F','Joins the boom to the tilt unit (sheet 2)',R('front_arm_head'),(-150,0,0)),
+  ('Cross screw','S','Locks the arm head in the boom',R('front_boom_cross_screw'),(-60,46,0)),
+  ('Cross nut','S','Clamps the cross screw',R('front_boom_cross_nut'),(-60,-32,0)),
+  ('Speed controller','D','Drives the motor; sits inside the boom',R('front_esc'),(-86,0,0)),
+  ('Rubber pad','F','Cushions the speed controller',R('front_esc_pad'),(-86,0,-20)),
+  ('Boom','F','Square carbon tube; slots let air cool the controller',R('front_boom'),(0,0,0)),
+  ('Saddle','F','Holds the boom under the wing',R('front_saddle'),(0,0,-48)),
+  ('Saddle screw','S','Pull the saddle up against the wing',R(*nr('front_saddle_screw#',(1,2,3,4))),(0,0,-92)),
+  ('Boom end cap','F','Closes the back of the boom',R('front_boom_cap'),(38,0,0)),
+  ('Threaded insert','F','Take the saddle screws, bonded in the blocks',['wing_boom_insert0a_R','wing_boom_insert0b_R','wing_boom_insert1a_R','wing_boom_insert1b_R'],(0,0,34)),
+  ('Wing block','F','Spread the load inside the wing',['wing_boom_block1_R','wing_boom_block2_R'],(0,0,58))],
+ chains=[('x',310,-21.1,['front_arm_head_R','front_esc_R','front_boom_R','front_boom_cap_R']),('z',341,293.5,['front_saddle_screw1_R','front_saddle_R','wing_boom_block1_R']),('z',405,326.5,['front_saddle_screw4_R','front_saddle_R','wing_boom_block2_R'])],
+ arcs=[],arrows=[dict(p=(0,310,12),q=(0,310,60),text='THRUST IN HOVER')],
+ how=['Motor thrust enters at the arm head (1).','The head fits the end of the boom (6). One cross screw (2) and nut (3) lock it.','The saddle (7) holds the boom under the wing.','Four screws (8) pass up into inserts (10) in two blocks (11) inside the wing.','The speed controller (4) sits inside the boom, where air through the slots cools it.']),
+dict(no=5,name='EX5 Control linkage',title='AILERON AND ELEVON LINKAGE',sub='Turns servo rotation into surface movement. Right aileron shown; the elevons work the same way.',view=(-.70,.40,.62),
+ rows=[('Servo tray','F','Holds the servo and closes the wing opening',R('aileron_servo_tray'),(0,0,-46)),
+  ('Tray screw','S','Hold the tray in the wing from below',R(*nr('aileron_tray_screw#',(1,2,3,4))),(0,0,-74)),
+  ('Tray lip','F','Frame bonded inside the wing for the screws',R('aileron_tray_lip'),(0,0,44)),
+  ('Servo','D','Turns the servo arm',R('aileron_servo'),(0,0,0)),
+  ('Servo screw','S','Hold the servo on its tray',R('aileron_servo_screw1','aileron_servo_screw2'),(0,30,0)),
+  ('Servo arm','M','Swings the front of the rod',R('aileron_servo_arm'),(0,42,0)),
+  ('Arm screw','S','Holds the arm on the servo shaft',R('aileron_arm_screw'),(0,72,0)),
+  ('Ball stud','M','Pivots for the two rod ends',R('aileron_arm_ball','aileron_horn_ball'),(0,64,0)),
+  ('Ball link','M','Snap on the ball studs',R('aileron_link_a','aileron_link_b'),(0,88,0)),
+  ('Push rod','M','Pushes and pulls the horn',R('aileron_pushrod'),(0,88,0)),
+  ('Horn','M','Lever bonded into the surface',R('aileron_horn'),(0,42,0)),
+  ('Hinge web','F','Rear edge of the wing with hinge fingers',R('aileron_hinge_web'),(0,0,95)),
+  ('Hinge rod','F','Hinge pin along the whole surface',R('aileron_hinge_rod'),(34,0,95)),
+  ('Aileron','M','Control surface',R('aileron'),(72,0,95))],
+ chains=[('y',401,4.86,['aileron_servo_R','aileron_servo_arm_R','aileron_arm_screw_R']),('z',406.8,586,['aileron_servo_tray_R','aileron_servo_R','aileron_tray_lip_R'])],
+ arcs=[dict(axis='y',c=(558,752,95),r=52,a0=65,a1=115,text='25\u00b0 UP, 25\u00b0 DOWN')],
+ how=['The servo (4) swings its arm (6).','The rod (10) carries that movement back to the horn (11) through two ball links (9).','Arm and horn are the same length and stay parallel, so the surface turns exactly as far as the servo.','The surface (14) turns on one hinge rod (13) threaded through the fingers of the hinge web (12).','Roll: ailerons move in opposite directions. Pitch: both elevons move together. Elevons can also move apart to help roll.']),
+dict(no=6,name='EX6 Wing joint',title='REMOVABLE WING JOINT',sub='The outer wings slide off for transport. Right side of the main wing shown; the tail uses the same joint.',view=(-.55,.50,.72),
+ rows=[('Wing bolt','S','Hold the wing centre on the body',nr('wing_bolt#',(1,2,3,4)),(0,0,285)),
+  ('Centre skin','F','Outer shape of the wing centre',['wing_centre_skin'],(0,0,220)),
+  ('Sleeve','F','Stop the bolts from crushing the wing',nr('wing_mount_sleeve#',(1,2,3,4)),(0,0,125)),
+  ('Wing support','F','Blocks on the body frames; take the bolts',nr('wing_support#',(1,2,3,4)),(0,0,-60)),
+  ('Centre spar','F','Tube that receives the joiner',['wing_centre_spar'],(0,0,0)),
+  ('Joiner','F','Inner tube that carries wing bending',['wing_joiner'],(0,130,48)),
+  ('Rear pin','F','Stops the wing twisting on the joiner',R('wing_aux_pin'),(0,130,48)),
+  ('Outer spar','F','Slides over the joiner',R('wing_spar'),(0,130,0)),
+  ('Lock block','F','Guides the lock screw in the outer wing',R('wing_lock_block'),(0,130,-52)),
+  ('Lock plug','F','Threaded plug inside the joiner',R('wing_lock_plug'),(0,130,80)),
+  ('Lock screw','S','One per side; stops the wing sliding off',R('wing_lock_screw'),(0,130,-88)),
+  ('Outer wing skin','F','Outer shape of the wing',R('wing_skin'),(0,130,220))],
+ chains=[('z',372,304,['wing_lock_screw_R','wing_lock_block_R','wing_spar_R','wing_joiner','wing_lock_plug_R']),('z',341,36,['wing_support1','wing_mount_sleeve1','wing_centre_skin','wing_bolt1'])],
+ arcs=[],arrows=[dict(p=(300,860,20),q=(300,960,20),text='SLIDES OFF')],
+ how=['Four bolts (1) hold the wing centre on the body supports (4).','The joiner (6) runs through the centre spar (5) and out of both sides.','The outer spar (8) slides over the joiner, which carries the bending load.','A pin (7) at the rear stops the wing twisting.','One screw (11) through the lock block (9) and spar into the plug (10) stops the wing sliding off. Undo one screw per side to remove the wings.']),
+dict(no=7,name='EX7 Equipment bay',title='BATTERY AND ELECTRONICS BAY',sub='The battery, flight controller, radios and power supplies share one floor inside the body.',view=(-.62,.62,.62),
+ rows=[('Hatch screw','S','Hold the hatch down',['battery_hatch_screw_x140_R','battery_hatch_screw_x140_L','battery_hatch_screw_x255_R','battery_hatch_screw_x255_L'],(0,0,290)),
+  ('Battery hatch','F','Opens the bay from above',['battery_hatch'],(0,0,255)),
+  ('Battery strap','S','Loop through the floor and hold the battery',['battery_strap1','battery_strap2'],(0,0,185)),
+  ('Battery pack','D','Lithium-ion, 6S3P, 324 Wh',['battery_pack'],(0,0,95)),
+  ('Grip mat','F','Stops the battery sliding',['battery_mat'],(0,0,60)),
+  ('Flight controller','D','Flies the aircraft; Pixhawk 6C',['flight_controller'],(0,0,95)),
+  ('Soft pad','F','Keep vibration away from the controller',nr('fc_pad#',(1,2,3,4)),(0,0,55)),
+  ('Airspeed sensor','D','Reads air pressure from the nose tube',['airspeed_sensor'],(0,0,60)),
+  ('Telemetry radio','D','Data link to the ground',['telemetry_radio'],(0,0,60)),
+  ('Radio receiver','D','Receives the pilot\u2019s commands',['receiver'],(0,0,60)),
+  ('Power module','D','Measures and passes on battery power',['power_module'],(0,0,60)),
+  ('Servo supply','D','Steps battery voltage down for the servos',['servo_supply'],(0,0,60)),
+  ('Nose shelf','F','Puts weight forward for balance',['nose_shelf'],(0,0,0)),
+  ('Equipment floor','F','Carbon panel fixed to the body frames',['equipment_floor'],(0,0,0)),
+  ('Lower body shell','F','Outer body',['lower_shell'],(0,0,-125))],
+ fixed={14:((129.5,194.2),(103.6,212.3))},
+ chains=[('z',220,0,['equipment_floor','battery_mat','battery_pack','battery_hatch']),('z',387,0,['equipment_floor','flight_controller'])],
+ arcs=[],
+ how=['Undo four screws (1) and lift the hatch (2) to change the battery.','Two straps (3) pass through slots in the floor (14) and hold the battery (4) on its grip mat (5).','The power module (11) feeds battery power to the flight controller (6) and measures it.','A separate supply (12) powers the servos, so servo load does not disturb the controller.','The controller sits on four soft pads (7), so its motion sensors see less vibration.']),
+dict(no=8,name='EX8 Camera and skid',title='CAMERA GIMBAL AND FRONT SKID',sub='Keeps the camera steady and off the ground.',view=(-.66,.26,.72),
+ rows=[('Body plate','F','Fixed to the bottom of the body',['gimbal_plate'],(0,0,0)),
+  ('Rubber damper','F','Filter out motor vibration',nr('gimbal_damper#',(1,2,3,4)),(0,0,-22)),
+  ('Damped plate','M','Hangs from the dampers',['gimbal_top_plate'],(0,0,-42)),
+  ('Yaw motor','D','Turns the camera left and right',['gimbal_yaw_motor'],(0,0,-62)),
+  ('Side arm','M','Joins the yaw motor to the camera ball',['gimbal_arm'],(0,0,-88)),
+  ('Camera ball','M','Holds the cameras and tilts up and down',['gimbal_ball'],(0,-62,-88)),
+  ('Camera lens','M','Daylight camera',['gimbal_lens'],(-34,-62,-88)),
+  ('Infrared lens','M','Heat camera',['gimbal_ir_lens'],(-34,-62,-88)),
+  ('Skid pad','F','Spreads landing loads into the body',['front_skid_pad'],(75,0,0)),
+  ('Skid screw','S','Hold the skid on the pad',['front_skid_screw1','front_skid_screw2'],(75,0,-112)),
+  ('Front skid','F','Loop that lands first and protects the camera',['front_skid'],(75,0,-46)),
+  ('Rubber foot','F','Grips and softens the touchdown',['front_skid_foot'],(75,0,-72))],
+ chains=[('z',74,0,['gimbal_plate','gimbal_top_plate','gimbal_yaw_motor','gimbal_arm'])],
+ arcs=[dict(axis='z',c=(74,0,-172),r=40,a0=150,a1=330,text='YAW')],
+ how=['Four rubber dampers (2) hang the camera below the body plate (1) and filter out vibration.','The yaw motor (4) turns the side arm (5) left and right.','The ball (6) tilts up and down on the end of the arm. Together they hold the picture steady.','The front skid (11) reaches below the camera, so it touches the ground first.']),
+]
+MOD='EX1'
+S1=dict(no=1,name='EX1 Whole aircraft',title='WHOLE AIRCRAFT',sub='Tandem-wing aircraft with four tilting motors: takes off like a drone, flies like an airplane.',view=(-.60,.55,.80),
+ rows=[('Top covers','F','Lift off to reach battery and electronics',[MOD+' Top covers'],(0,0,330)),
+  ('Main wing centre','F','Bolts to the body and carries the outer wings',[MOD+' Wing centre'],(0,0,190)),
+  ('Outer main wing','F','Slides on and off; has the aileron (sheets 5, 6)',[MOD+' Outer wing R',MOD+' Outer wing L'],(0,250,190)),
+  ('Tail wing centre','F','Bolts to the tail block',[MOD+' Tail centre'],(110,0,190)),
+  ('Outer tail wing','F','Slides on and off; has the elevon (sheets 5, 6)',[MOD+' Outer tail R',MOD+' Outer tail L'],(110,250,190)),
+  ('Front motor arm','M','Tilts and drives the front propeller (sheets 2 to 4)',[MOD+' Front arm R',MOD+' Front arm L'],(-60,250,20)),
+  ('Rear motor arm','M','Same unit at the back, with landing skid',[MOD+' Rear arm R',MOD+' Rear arm L'],(50,250,20)),
+  ('Battery','D','324 Wh pack, strapped to the floor (sheet 7)',[MOD+' Battery'],(0,0,95)),
+  ('Body','F','Shell, frames, floor and electronics (sheet 7)',[MOD+' Body'],(0,0,0)),
+  ('Camera gimbal','M','Steadies the camera (sheet 8)',[MOD+' Gimbal'],(-40,0,-85)),
+  ('Front skid','F','Protects the camera on landing (sheet 8)',[MOD+' Front skid'],(40,0,-85))],
+ chains=[],arcs=[],
+ how=['Take-off: all four motors point up and lift the aircraft like a drone.','Transition: the motors tilt forward and the wings start to carry the weight.','Cruise: the motors point forward, and ailerons and elevons steer like an airplane.','Landing: the motors tilt back up and the aircraft comes down on its skids.','For transport, the four outer wing panels slide off with the motor arms attached.'])
+import re,json,os
+def modules():
+    t=json.load(open('tree.json')); al=[p for k,v in t.items() if k!='dolphin_style_vtol' for p in v]; o={}
+    def side(p): return p[-1] if p[-2:] in('_R','_L') else ''
+    for p in al:
+        s=side(p)
+        if re.match(r'(battery_hatch|wing_fairing|rear_deck|tail_cap(?!_block|_insert)|gps_)',p): k='Top covers'
+        elif re.match(r'(gimbal)',p): k='Gimbal'
+        elif re.match(r'(front_skid)',p): k='Front skid'
+        elif re.match(r'battery_(pack|mat|strap)',p): k='Battery'
+        elif re.match(r'(wing_centre|wing_joiner|wing_mount|wing_cap|wing_bolt|wing_aux_pin|wing_lock_plug)',p): k='Wing centre'
+        elif re.match(r'(tail_centre|tail_joiner|tail_mount|tail_cap_|tail_bolt|tail_aux_pin|tail_lock_plug)',p): k='Tail centre'
+        elif re.match(r'(wing_support|tail_block|tail_insert)',p): k='Body'
+        elif s and re.match(r'(wing_|aileron)',p): k='Outer wing '+s
+        elif s and re.match(r'(tail_|elevon)',p): k='Outer tail '+s
+        elif s and re.match(r'front_',p): k='Front arm '+s
+        elif s and re.match(r'(rear_|skid_)',p): k='Rear arm '+s
+        else: k='Body'
+        o.setdefault(k,[]).append(p)
+    return o
+def offset(row,p):
+    dx,dy,dz=row[4]; return (dx,-dy if p.endswith(' L') else dy,dz)
