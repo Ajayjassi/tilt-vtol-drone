@@ -1,0 +1,11 @@
+cadquery
+bpy
+numpy
+scipy
+trimesh
+python-fcl
+ezdxf
+shapely
+openpyxl
+matplotlib
+pillow

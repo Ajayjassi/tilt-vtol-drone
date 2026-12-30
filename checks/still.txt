@@ -1,0 +1,12 @@
+  slow nose_frame lower_shell 18
+  slow rear_wing_frame lower_shell 18
+  slow tail_block tail_cap 13
+  slow front_wing_frame lower_shell 19
+  slow aft_frame lower_shell 18
+  slow tail_block lower_shell 15
+  slow battery_hatch_lip_R battery_hatch_lip_L 53
+  slow gimbal_plate lower_shell 9
+  slow lower_shell nose_shelf 8
+  slow equipment_floor lower_shell 36
+still: 466 parts, 108345 pairs, 754 with touching boxes
+0 hits, 117 s

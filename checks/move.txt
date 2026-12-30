@@ -1,0 +1,5 @@
+  propeller disc front_R closest 17.9 mm to wing_skin_R at front_R tilt 105
+  propeller disc rear_R closest 11.9 mm to wing_skin_R at rear_R tilt 55
+  propeller disc front_L closest 17.9 mm to wing_skin_L at front_L tilt 105
+  propeller disc rear_L closest 11.9 mm to wing_skin_L at rear_L tilt 55
+move: 136 positions, 3112 exact tests, 0 hit pairs, 30 s
