@@ -2,6 +2,22 @@
 
 A tandem-wing drone that takes off vertically and flies on its wings. Four motors tilt between hover and forward flight, and two ailerons and two elevons steer it in cruise. This repository holds the complete design: the Blender model, a SolidWorks assembly, CAD for every made part, print and cut files, drawings, the parts list, and the Python code that generates it all.
 
+## Videos
+
+**Blender animation**
+
+[![Blender animation of the drone tilting its motors between cruise and hover](docs/images/blender_animation.gif)](docs/video/blender_animation.mp4)
+
+[Watch in full quality](docs/video/blender_animation.mp4) (14 seconds, 1920x1080). The propellers are slowed down so you can see them turn. This is an animation, not a flight simulation.
+
+**SolidWorks spin and tilt**
+
+[![SolidWorks assembly with the propellers spinning and the motors tilting](docs/images/solidworks_spin_and_tilt.gif)](docs/video/solidworks_spin_and_tilt.mp4)
+
+[Watch in full quality](docs/video/solidworks_spin_and_tilt.mp4) (8 seconds).
+
+## Pictures
+
 ![The drone in hover](docs/images/drone_hover.png)
 
 > **Status: design only.** Nothing has been built, flown or strength tested. Mass and all other figures are calculated from the CAD. Read [Before you build](#before-you-build) first.
@@ -40,7 +56,7 @@ The structure is 7075-T6 aluminium, carbon tube and plate, and birch/balsa ply r
 
 | Folder | Contents |
 | --- | --- |
-| [`model/`](model) | Blender file with working tilt, propeller and control-surface motion |
+| [`model/`](model) | Blender file with working tilt, propeller and control-surface motion, and a second one with the animation |
 | [`cad/assembly/`](cad/assembly) | The whole aircraft as one STEP file. It is zipped because it unpacks to 226 MB, over GitHub's file limit |
 | [`cad/parts/`](cad/parts) | 222 STEP files, one for each made part, sorted into `part`, `print`, `sheet` and `shell` |
 | [`manufacturing/print/`](manufacturing/print) | 83 STL files for 3D printing |
@@ -55,6 +71,8 @@ Names ending in `_L` and `_R` are the left and right parts. All dimensions are i
 ## Moving the Blender model
 
 Open `model/dolphin_vtol.blend`, select the object named `CONTROLS`, and change its custom properties. There is one tilt and one spin value for each motor, and one angle for each aileron and elevon.
+
+`model/dolphin_vtol_animation.blend` is the scene behind the Blender video, with the motion and cameras already set up. Open it and press Space to play it.
 
 ## SolidWorks assembly
 
